@@ -17,7 +17,11 @@ Mở địa chỉ được Vite hiển thị trong terminal. Để tạo bản t
 
 Khách chọn điểm đón, điểm đến và ngày đi, hoặc chọn nút trên thẻ tuyến. Trên thiết bị hỗ trợ chia sẻ nội dung, khách có thể chọn Zalo và người nhận trong bảng chia sẻ. Nút sao chép và mở Zalo dẫn tới 0706392702 để khách dán nội dung vào cuộc trò chuyện. Trình duyệt không thể tự dán vào khung chat của Zalo. Nút gọi sử dụng cùng số điện thoại. Website hiện chưa có máy chủ lưu đơn hay xác nhận đặt xe tự động.
 
-Tuyến Sài Gòn đến Cần Thơ (Ninh Kiều) được đặt giá 1.400.000 ₫ cho một chiều. Các tuyến còn lại dùng nút liên hệ báo giá. Danh sách tuyến và nội dung Anh/Việt nằm trong `src/main.jsx`.
+Tuyến Sài Gòn đến Cần Thơ (Ninh Kiều) có giá 1.400.000 VND cho xe 4 chỗ. Danh sách tuyến nổi bật và nội dung Anh/Việt nằm trong `src/main.jsx`.
+
+## Bảng giá
+
+Giá tuyến và tour bằng USD/VND được lưu trong `src/pricing.js`, đối chiếu với [Mui Ne Transfers](https://muinetransfers.com/). Trang hiển thị cả tên tiếng Việt và tiếng Anh. Khách có thể chọn tuyến, loại xe và chiều đi khi tạo yêu cầu đặt xe.
 
 ## Hình ảnh
 
