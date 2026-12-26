@@ -44,6 +44,5 @@ export default function PriceList({ lang, onBook }) {
         <li>{vi ? 'Quãng đường thêm 10.000 VND/km.' : 'Extra distance 10.000 VND/km.'}</li>
       </ul>
     </div></div>
-    <p className="fare-source">{vi ? 'Nguồn bảng giá tham khảo' : 'Price list reference'} <a href="https://muinetransfers.com/" target="_blank" rel="noopener noreferrer">Mui Ne Transfers</a></p>
   </div></section>;
 }
